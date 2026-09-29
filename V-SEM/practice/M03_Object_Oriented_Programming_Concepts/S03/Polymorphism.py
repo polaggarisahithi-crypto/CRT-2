@@ -65,5 +65,7 @@ class Dog(animal):
 class cat(animal):
     def sound(self):
         print("Meow-Meow")
+        super().sound()
 for obj in[Dog(),cat()]:
     obj.sound()
+
